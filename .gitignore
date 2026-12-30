@@ -1,0 +1,11 @@
+node_modules
+dist
+.env
+.chrome_profile
+queue
+sent
+logs
+uploads
+data
+.playwright-cli
+*.log

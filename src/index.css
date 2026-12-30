@@ -1,0 +1,240 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Outfit", system-ui, -apple-system, sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html,
+  body {
+    font-family: var(--font-sans);
+    background-color: #040710;
+    color: #eef4fb;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(148, 163, 184, 0.24) transparent;
+  }
+
+  *::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  *::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  *::-webkit-scrollbar-thumb {
+    background: rgba(148, 163, 184, 0.24);
+    border-radius: 9999px;
+  }
+
+  *::-webkit-scrollbar-thumb:hover {
+    background: rgba(94, 234, 212, 0.42);
+  }
+}
+
+/* Deep Obsidian-Aurora Spatial Canvas for Translucent Glass Refraction */
+.studio-canvas {
+  position: relative;
+  background-color: #040710;
+  background-image:
+    radial-gradient(ellipse 52% 44% at 10% 6%, rgba(45, 212, 191, 0.16), transparent 68%),
+    radial-gradient(ellipse 46% 42% at 88% 10%, rgba(56, 189, 248, 0.14), transparent 70%),
+    radial-gradient(ellipse 48% 45% at 74% 88%, rgba(16, 185, 129, 0.11), transparent 70%),
+    radial-gradient(ellipse 36% 32% at 18% 86%, rgba(245, 158, 11, 0.055), transparent 72%),
+    radial-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(160deg, #040710 0%, #070d1b 52%, #040812 100%);
+  background-size:
+    100% 100%,
+    100% 100%,
+    100% 100%,
+    100% 100%,
+    28px 28px,
+    100% 100%;
+  background-attachment: fixed;
+}
+
+/* Floating Left Glass Dock & Dialogs */
+.glass-dock {
+  background: linear-gradient(168deg, rgba(20, 30, 50, 0.62) 0%, rgba(9, 15, 28, 0.48) 100%);
+  backdrop-filter: blur(32px) saturate(180%);
+  -webkit-backdrop-filter: blur(32px) saturate(180%);
+  border: 1px solid rgba(255, 255, 255, 0.11);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.18),
+    inset 0 -1px 0 rgba(255, 255, 255, 0.04),
+    0 28px 60px -20px rgba(0, 0, 0, 0.78);
+}
+
+/* Sticky Floating Command Bar */
+.glass-topbar {
+  background: linear-gradient(180deg, rgba(16, 25, 44, 0.66) 0%, rgba(10, 16, 30, 0.54) 100%);
+  backdrop-filter: blur(28px) saturate(180%);
+  -webkit-backdrop-filter: blur(28px) saturate(180%);
+  border: 1px solid rgba(255, 255, 255, 0.11);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.17),
+    0 18px 42px -18px rgba(0, 0, 0, 0.72);
+}
+
+/* Primary Frosted Glass Card / Workspace Surface */
+.glass-panel {
+  background: linear-gradient(152deg, rgba(255, 255, 255, 0.075) 0%, rgba(255, 255, 255, 0.022) 100%);
+  backdrop-filter: blur(26px) saturate(165%);
+  -webkit-backdrop-filter: blur(26px) saturate(165%);
+  border: 1px solid rgba(255, 255, 255, 0.105);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.16),
+    0 24px 48px -22px rgba(0, 0, 0, 0.72);
+}
+
+/* Recessed Translucent Glass Input, Segment Track, or Preview Well */
+.glass-well {
+  background: rgba(4, 8, 18, 0.44);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  box-shadow:
+    inset 0 2px 6px rgba(0, 0, 0, 0.35),
+    0 1px 0 rgba(255, 255, 255, 0.04);
+  transition: border-color 160ms ease, box-shadow 160ms ease, background 160ms ease;
+}
+
+.glass-well:focus,
+.glass-well:focus-within {
+  background: rgba(6, 12, 26, 0.62);
+  border-color: rgba(94, 234, 212, 0.48);
+  box-shadow:
+    inset 0 2px 6px rgba(0, 0, 0, 0.35),
+    0 0 0 2px rgba(45, 212, 191, 0.18);
+}
+
+/* Interactive Frosted Glass Tile (Presets, Thread Items, Catalog Items) */
+.glass-tile {
+  background: linear-gradient(150deg, rgba(255, 255, 255, 0.062) 0%, rgba(255, 255, 255, 0.02) 100%);
+  backdrop-filter: blur(18px) saturate(150%);
+  -webkit-backdrop-filter: blur(18px) saturate(150%);
+  border: 1px solid rgba(255, 255, 255, 0.095);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.12),
+    0 12px 26px -16px rgba(0, 0, 0, 0.6);
+  transition: transform 180ms cubic-bezier(0.16, 1, 0.3, 1), border-color 160ms ease, background 160ms ease;
+}
+
+.glass-tile:hover {
+  background: linear-gradient(150deg, rgba(255, 255, 255, 0.095) 0%, rgba(255, 255, 255, 0.036) 100%);
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+/* Active Selected Glass Tile (Luminous Glacial Teal-Cyan Refraction) */
+.glass-active {
+  background: linear-gradient(145deg, rgba(45, 212, 191, 0.20) 0%, rgba(56, 189, 248, 0.11) 100%);
+  backdrop-filter: blur(20px) saturate(175%);
+  -webkit-backdrop-filter: blur(20px) saturate(175%);
+  border: 1px solid rgba(94, 234, 212, 0.45);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.24),
+    0 14px 30px -14px rgba(20, 184, 166, 0.35);
+}
+
+/* Primary Luminous Glass CTA */
+.glass-btn-primary {
+  background: linear-gradient(135deg, #5eead4 0%, #2dd4bf 46%, #38bdf8 100%);
+  color: #031319;
+  font-weight: 700;
+  border: 1px solid rgba(255, 255, 255, 0.48);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.65),
+    0 10px 24px -10px rgba(45, 212, 191, 0.52);
+  transition: transform 160ms cubic-bezier(0.16, 1, 0.3, 1), filter 160ms ease, box-shadow 160ms ease;
+}
+
+.glass-btn-primary:hover:not(:disabled) {
+  filter: brightness(1.06);
+  transform: translateY(-1px);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.72),
+    0 14px 30px -10px rgba(56, 189, 248, 0.56);
+}
+
+.glass-btn-primary:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.glass-btn-primary:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+/* Secondary Frosted Glass Button */
+.glass-btn-secondary {
+  background: rgba(255, 255, 255, 0.062);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  color: #e2ecf7;
+  border: 1px solid rgba(255, 255, 255, 0.13);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.14);
+  transition: transform 160ms cubic-bezier(0.16, 1, 0.3, 1), border-color 160ms ease, background 160ms ease, color 160ms ease;
+}
+
+.glass-btn-secondary:hover:not(:disabled) {
+  background: rgba(255, 255, 255, 0.11);
+  border-color: rgba(94, 234, 212, 0.38);
+  color: #ffffff;
+}
+
+.glass-btn-secondary:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+/* Active Segmented Tab inside .glass-well */
+.glass-tab-active {
+  background: linear-gradient(135deg, rgba(94, 234, 212, 0.94) 0%, rgba(56, 189, 248, 0.9) 100%);
+  color: #031319;
+  font-weight: 700;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.6),
+    0 4px 12px -4px rgba(45, 212, 191, 0.5);
+}
+
+/* Frosted Chat Bubbles */
+.glass-bubble-out {
+  background: linear-gradient(145deg, rgba(20, 184, 166, 0.25) 0%, rgba(14, 116, 144, 0.22) 100%);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(94, 234, 212, 0.30);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.18);
+}
+
+.glass-bubble-in {
+  background: rgba(255, 255, 255, 0.068);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

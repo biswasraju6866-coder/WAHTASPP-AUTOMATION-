@@ -1,0 +1,8 @@
+{
+  "name": "facebook Automation Studio",
+  "description": "Local-first WhatsApp Automation Agent \u0026 Business Campaign Studio with Gemini AI writer, Playwright Web \u0026 Meta Cloud dual modes, CSV queue anti-ban controls, inbox auto-reply watcher, and AI Manager REST API.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
